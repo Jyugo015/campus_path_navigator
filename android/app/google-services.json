@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "729144196135",
+    "project_id": "campus-path-navigator",
+    "storage_bucket": "campus-path-navigator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729144196135:android:9ef274ec57ad2df6ece202",
+        "android_client_info": {
+          "package_name": "com.example.campus_path_navigator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjp46v81CJ7gig9Q-eEjftwpvboDNnx7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

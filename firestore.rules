@@ -1,0 +1,49 @@
+rules_version = '2';
+
+// Firestore security rules for Campus Path Navigator.
+//
+// NOT auto-deployed. Editing this file changes nothing until you run:
+//
+//     firebase deploy --only firestore:rules
+//
+// (or paste it into Firebase Console > Firestore Database > Rules > Publish).
+// This file is the source of truth — edit it here first so the rules stay in
+// version control alongside the code that depends on them.
+//
+// Rules do NOT cascade into subcollections: a `match /users/{uid}` block grants
+// nothing under `users/{uid}/timetable`. Every subcollection needs its own
+// match, or its reads and writes fail with PERMISSION_DENIED.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Campus POI catalogue (built-in locations synced by PoiService plus
+    // user-added ones).
+    //
+    // Read is PUBLIC on purpose: the app has a guest / visitor mode that
+    // browses without creating a Firebase account, so request.auth is null
+    // for those users. The data is public campus information.
+    //
+    // Write requires a signed-in account — that covers the built-in sync on
+    // first sign-in and Profile > Manage Campus Locations.
+    match /pois/{poiId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+
+    // Per-user profile document, and the favourites subcollection under it.
+    // Strictly private to the owner.
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /favorites/{favouriteId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+
+      // Imported / hand-entered class timetable (TimetableService).
+      match /timetable/{entryId} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+    }
+  }
+}

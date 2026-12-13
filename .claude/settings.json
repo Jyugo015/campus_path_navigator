@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o \"C:/Users/Lim Ye Woon/.claude/signin.png\" \"https://www.figma.com/api/mcp/asset/7ff055cc-01c1-412e-bb23-d3296f0e4f6f\")",
+      "Bash(curl -s -o \"C:/Users/Lim Ye Woon/.claude/search.png\" \"https://www.figma.com/api/mcp/asset/5350f9b4-3016-482b-986e-acdca55b6e1c\")",
+      "Bash(curl -s -o \"C:/Users/Lim Ye Woon/.claude/outdoor_nav.png\" \"https://www.figma.com/api/mcp/asset/0b509b61-5a6f-4680-a3a2-6f16d881820c\")",
+      "Bash(curl -s -o \"C:/Users/Lim Ye Woon/.claude/ar_indoor.png\" \"https://www.figma.com/api/mcp/asset/3173892e-b5f5-4718-8cb3-6e1ef3ecaf05\")",
+      "Read(//c/Users/Lim Ye Woon/.claude/**)",
+      "Bash(flutter pub *)",
+      "Bash(flutter build *)"
+    ]
+  }
+}

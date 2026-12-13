@@ -1,0 +1,53 @@
+Create an English Google Form titled "UM Nav - User Testing Feedback" for a Universiti Malaya campus navigation app. Generate the form itself.
+
+Purpose: evaluate task completion, usability, navigation, reliability and improvement priorities. Target 6-8 minutes after testing. Use neutral language. Do not invent features.
+
+Description: "Thank you for testing UM Nav. Please answer based on what you actually tried, including unsuccessful attempts. Choose Not tested when appropriate. Participation is voluntary. Do not include passwords, student IDs or sensitive personal information."
+
+Settings: no quiz, no email collection, no file uploads, no sign-in requirement where possible, progress bar on, no question shuffling. All paragraph questions and grids are optional; other questions required unless stated otherwise. For grids allow one answer per row, but do not require every row. Report unsupported settings/branching to the owner outside the form.
+
+SECTION 1: Participation
+1. Willing to participate? Multiple choice: Yes / No. Yes continues; No submits immediately, skipping all remaining questions.
+
+SECTION 2: Testing context
+2. Connection to UM? Multiple choice: Undergraduate / Postgraduate / Staff / Visitor / Other / Prefer not to say.
+3. Familiarity with tested campus area? Multiple choice: Not at all / Slightly / Moderately / Very / Extremely familiar.
+4. Test platform? Multiple choice: Android / iPhone / Mobile web browser / Desktop web browser / Other.
+5. Device model and OS version, if known? Optional short answer.
+6. Test setting? Multiple choice: Campus outdoors / Campus indoors / Both / Remote without walking the route / Other.
+7. Features attempted? Checkboxes: Guest access or login / Search and location details / Outdoor navigation / Indoor maps and room navigation / AR navigation / Favourites / Add or edit timetable / Import timetable / Navigate from timetable / Other. Help: Failed attempts count too.
+
+SECTION 3: Task completion
+8. Task outcomes? Multiple-choice grid.
+Rows: Access app; Find a campus destination; Start outdoor navigation; Reach outdoor destination; Find indoor floor and room; Reach room using indoor or AR guidance; Save and find a favourite; Add or edit a class; Import timetable; Navigate from a class.
+Columns: Completed independently / Completed with help / Attempted but failed / Not attempted or not applicable.
+Help: Do not report physical arrival if testing remotely.
+9. Which task was difficult, and where did you get stuck? Paragraph.
+
+SECTION 4: Usability
+10. Rate these statements. Multiple-choice grid.
+Rows: Getting started was easy; Features were easy to find; Labels and icons were understandable; Text was readable; The next action was clear; After a problem, I understood how to continue.
+Columns: Strongly disagree / Disagree / Neutral / Agree / Strongly agree / Unable to judge.
+
+SECTION 5: Navigation
+11. Rate only navigation you tested. Multiple-choice grid.
+Rows: Outdoor position matched my location; Outdoor route was practical to follow; Directions were understandable; Indoor floor selection was clear; Target room was easy to identify; Indoor position matched my location; AR guidance made the next direction clear; Guidance updated in time; Arrival indication was appropriate.
+Columns: Strongly disagree / Disagree / Neutral / Agree / Strongly agree / Not tested or unable to judge.
+12. Describe navigation problems, including building, floor or room if relevant. Paragraph. Ask expected vs actual behaviour. Avoid personal location history.
+
+SECTION 6: Features and reliability
+13. Feature ease of use? Multiple-choice grid.
+Rows: Favourites; Add or edit classes; Timetable import; Navigation from a class.
+Columns: Very difficult / Difficult / Neutral / Easy / Very easy / Not tested.
+14. Technical problems? Checkboxes: Crash / Freeze / Slow loading / Unresponsive controls / Overlapping or cut-off UI / Camera or location permission issue / Login or guest access issue / Saved data missing / Import failed or incorrect / None / Other. Help: Select None alone.
+15. Describe the main issue: steps, expected result, actual result, error message and whether repeated. Paragraph.
+16. Main issue impact? Multiple choice: No issue / Minor inconvenience / Slowed me down but task completed / Blocked one task / Prevented further testing.
+
+SECTION 7: Overall feedback
+17. Overall satisfaction? Linear scale 1-5: Very dissatisfied to Very satisfied.
+18. Usefulness for your campus navigation needs? Multiple choice: Not at all / Slightly / Moderately / Very / Extremely useful / Unable to judge.
+19. What worked best? Paragraph.
+20. What should be improved first, and why? Paragraph.
+21. Other suggestions? Paragraph.
+
+Confirmation: "Thank you for testing UM Nav. Your feedback will help identify issues and improve the app."

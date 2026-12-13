@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Figma__get_screenshot",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "PowerShell(Start-Process \"ms-settings:developers\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Lim Ye Woon\\\\OneDrive - Universiti Malaya\\\\Documents\\\\um\\\\y3s2\\\\Campus Path Navigator\\\\campus_path_navigator\" -Recurse -Directory)",
+      "Bash(Select-Object -First 20)",
+      "Bash(Format-Table FullName)",
+      "Bash(python -c \"import pdfplumber, pypdf, docx; print\\('libs ok'\\)\")",
+      "Bash(Get-ChildItem -Recurse -Directory)",
+      "Bash(Select-Object -First 30 FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Lim Ye Woon\\\\OneDrive - Universiti Malaya\\\\Documents\\\\um\\\\y3s2\\\\Campus Path Navigator\\\\campus_path_navigator\" -Force)",
+      "Bash(Select-Object Name, FullName)"
+    ]
+  }
+}

@@ -1,0 +1,2337 @@
+[
+  {
+    "id": "faculty_built_environment",
+    "name": "Faculty of Built Environment",
+    "category": "buildings",
+    "lat": 3.116414296153846,
+    "lon": 101.65518715,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "fakulti alam bina",
+      "fab"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/992791288",
+    "osmName": "Fakulti Alam Bina",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "faculty_dentistry",
+    "name": "Faculty of Dentistry",
+    "category": "buildings",
+    "lat": 3.1112543583333334,
+    "lon": 101.65323110833333,
+    "building": "Faculty of Dentistry",
+    "keywords": [
+      "fakulti pergigian"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996093253",
+    "osmName": "Fakulti Pergigian",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "faculty_pharmacy",
+    "name": "Faculty of Pharmacy",
+    "category": "buildings",
+    "lat": 3.1152892,
+    "lon": 101.6518722,
+    "building": "Faculty of Pharmacy",
+    "keywords": [
+      "fakulti farmasi"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9197859029",
+    "osmName": "Fakulti Farmasi",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "faculty_creative_arts",
+    "name": "Faculty of Creative Arts",
+    "category": "buildings",
+    "lat": 3.1211432,
+    "lon": 101.6570026,
+    "building": "Faculty of Creative Arts",
+    "keywords": [
+      "fakulti seni kreatif"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9197859028",
+    "osmName": "Fakulti Seni Kreatif",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "faculty_sports",
+    "name": "Faculty of Sports and Exercise Science",
+    "category": "buildings",
+    "lat": 3.1300387,
+    "lon": 101.6596982,
+    "building": "Faculty of Sports and Exercise Science",
+    "keywords": [
+      "fakulti sains sukan",
+      "sports faculty"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9197859039",
+    "osmName": "Pusat Sukan & Sains Eksesais",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "academy_islamic",
+    "name": "Academy of Islamic Studies (API)",
+    "category": "buildings",
+    "lat": 3.1326788277777777,
+    "lon": 101.65746878333333,
+    "building": "Academy of Islamic Studies (API)",
+    "keywords": [
+      "akademi pengajian islam",
+      "api"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996053340",
+    "osmName": "Akademi Pengajian Islam",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "academy_malay",
+    "name": "Academy of Malay Studies (APM)",
+    "category": "buildings",
+    "lat": 3.1247553,
+    "lon": 101.6524817,
+    "building": "Academy of Malay Studies (APM)",
+    "keywords": [
+      "akademi pengajian melayu",
+      "apm"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9197840692",
+    "osmName": "Akademi Pengajian Melayu",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "pasum",
+    "name": "Centre for Foundation Studies (PASUM)",
+    "category": "buildings",
+    "lat": 3.1228054098360656,
+    "lon": 101.65868283770492,
+    "building": "Centre for Foundation Studies (PASUM)",
+    "keywords": [
+      "pusat asasi sains",
+      "pasum"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031937388",
+    "osmName": "Pusat Asasi Sains Universiti Malaya",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "exam_hall",
+    "name": "UM Examination Hall (Dewan Peperiksaan)",
+    "category": "buildings",
+    "lat": 3.115080322222222,
+    "lon": 101.65860015555556,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "exam hall",
+      "examination building",
+      "bangunan peperiksaan",
+      "dewan peperiksaan",
+      "aasc"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/468195486",
+    "osmName": "Bangunan Peperiksaan",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "chancellery",
+    "name": "Chancellery (Bangunan Canseleri)",
+    "category": "buildings",
+    "lat": 3.120314,
+    "lon": 101.65762300000002,
+    "building": "Chancellery (Bangunan Canseleri)",
+    "keywords": [
+      "canseleri",
+      "administration"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/359488243",
+    "osmName": "Bangunan Canseleri",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "hir",
+    "name": "High Impact Research (HIR) Building",
+    "category": "buildings",
+    "lat": 3.1224833608695657,
+    "lon": 101.65655907391304,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "hir",
+      "penyelidikan berimpak tinggi"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358003631",
+    "osmName": "Bangunan Penyelidikan Berimpak Tinggi",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "aei",
+    "name": "Asia-Europe Institute (AEI)",
+    "category": "buildings",
+    "lat": 3.1253759071428573,
+    "lon": 101.65923502857143,
+    "building": "Asia-Europe Institute (AEI)",
+    "keywords": [
+      "aei",
+      "institut asia eropah"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/359484658",
+    "osmName": "Institusi Asia Eropah",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "ias",
+    "name": "Institute for Advanced Studies (IAS)",
+    "category": "buildings",
+    "lat": 3.1245343466666666,
+    "lon": 101.65930773333334,
+    "building": "Institute for Advanced Studies (IAS)",
+    "keywords": [
+      "ias",
+      "institut pengajian termaju",
+      "advanced studies complex"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031937364",
+    "osmName": "Institut Pengajian Termaju",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kppi",
+    "name": "Research Management & Innovation Complex (KPPI / INPUMA)",
+    "category": "buildings",
+    "lat": 3.124043006451613,
+    "lon": 101.65995894516129,
+    "building": "Research Management & Innovation Complex (KPPI / INPUMA)",
+    "keywords": [
+      "kppi",
+      "inpuma",
+      "ippp",
+      "research management"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/13808990",
+    "osmName": "Kompleks Pengurusan Penyelidikan & Inovasi",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "aaj",
+    "name": "Ambang Asuhan Jepun (AAJ)",
+    "category": "buildings",
+    "lat": 3.122721535714286,
+    "lon": 101.66018780714285,
+    "building": "Ambang Asuhan Jepun (AAJ)",
+    "keywords": [
+      "aaj",
+      "japanese preparation"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1009954071",
+    "osmName": "Ambang Asuhan Jepun",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk2",
+    "name": "Kolej Kediaman 2 — Tuanku Bahiyah (KK2)",
+    "category": "accommodation",
+    "lat": 3.1177316351851854,
+    "lon": 101.65708605,
+    "building": "KK2",
+    "keywords": [
+      "kk2",
+      "kolej 2",
+      "residential college",
+      "Tuanku Bahiyah"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1007727371",
+    "osmName": "Kolej Kediaman Tuanku Bahiyah (KK2)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk3",
+    "name": "Kolej Kediaman 3 — Tuanku Kurshiah (KK3)",
+    "category": "accommodation",
+    "lat": 3.124018151612903,
+    "lon": 101.65060151290324,
+    "building": "KK3",
+    "keywords": [
+      "kk3",
+      "kolej 3",
+      "residential college",
+      "Tuanku Kurshiah"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1021004515",
+    "osmName": "Kolej Kediaman Tuanku Kurshiah (KK3)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk4",
+    "name": "Kolej Kediaman 4 — Bestari (KK4)",
+    "category": "accommodation",
+    "lat": 3.1252162612903227,
+    "lon": 101.64944357419354,
+    "building": "KK4",
+    "keywords": [
+      "kk4",
+      "kolej 4",
+      "residential college",
+      "Bestari"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/18004465",
+    "osmName": "Kolej Kediaman Bestari (KK4)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk5",
+    "name": "Kolej Kediaman 5 — Dayasari (KK5)",
+    "category": "accommodation",
+    "lat": 3.1275292258064518,
+    "lon": 101.65858501935483,
+    "building": "KK5",
+    "keywords": [
+      "kk5",
+      "kolej 5",
+      "residential college",
+      "Dayasari"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996047856",
+    "osmName": "Kolej Kediaman Dayasari (KK5)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk6",
+    "name": "Kolej Kediaman 6 — Ibnu Sina (KK6)",
+    "category": "accommodation",
+    "lat": 3.114824625,
+    "lon": 101.65497484,
+    "building": "KK6",
+    "keywords": [
+      "kk6",
+      "kolej 6",
+      "residential college",
+      "Ibnu Sina"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/13372647",
+    "osmName": "Kolej Kediaman Ibnu Sina (KK6)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk7",
+    "name": "Kolej Kediaman 7 — Za’ba (KK7)",
+    "category": "accommodation",
+    "lat": 3.1261626575757573,
+    "lon": 101.65058973939394,
+    "building": "KK7",
+    "keywords": [
+      "kk7",
+      "kolej 7",
+      "residential college",
+      "Za’ba"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1162441098",
+    "osmName": "Kolej Kediaman Za'ba (KK7)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk9",
+    "name": "Kolej Kediaman 9 — Tun Syed Zahiruddin (KK9)",
+    "category": "accommodation",
+    "lat": 3.120932104347826,
+    "lon": 101.64587222173914,
+    "building": "KK9",
+    "keywords": [
+      "kk9",
+      "kolej 9",
+      "residential college",
+      "Tun Syed Zahiruddin"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/17087779",
+    "osmName": "Kolej Kediaman Tun Syed Zahiruddin (KK9)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk11",
+    "name": "Kolej Kediaman 11 — Raja Ungku Aziz (KK11)",
+    "category": "accommodation",
+    "lat": 3.1294415266666666,
+    "lon": 101.66065443333333,
+    "building": "KK11",
+    "keywords": [
+      "kk11",
+      "kolej 11",
+      "residential college",
+      "Raja Ungku Aziz"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996669810",
+    "osmName": "Kolej Kediaman Raja Ungku Aziz (KK11)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk12",
+    "name": "Kolej Kediaman 12 — Raja Dr. Nazrin Shah (KK12)",
+    "category": "accommodation",
+    "lat": 3.125439939130435,
+    "lon": 101.66072583913042,
+    "building": "KK12",
+    "keywords": [
+      "kk12",
+      "kolej 12",
+      "residential college",
+      "Raja Dr. Nazrin Shah"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/992786250",
+    "osmName": "Kolej Kediaman Raja Dr. Nazrin Shah (KK12)",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "kk13",
+    "name": "Kolej Kediaman 13 — Kolej Kediaman Ke-13 (KK13)",
+    "category": "accommodation",
+    "lat": 3.119956995454545,
+    "lon": 101.64014890454546,
+    "building": "KK13",
+    "keywords": [
+      "kk13",
+      "kolej 13",
+      "residential college",
+      "Kolej Kediaman Ke-13"
+    ],
+    "off": true,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/14114109",
+    "osmName": "Kolej Kediaman Ke-13 Universiti Malaya",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "international_house",
+    "name": "International House (Rumah Antarabangsa UM)",
+    "category": "accommodation",
+    "lat": 3.1195007833333332,
+    "lon": 101.63757276666666,
+    "building": "International House (Rumah Antarabangsa UM)",
+    "keywords": [
+      "ih",
+      "international house",
+      "rumah antarabangsa"
+    ],
+    "off": true,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/17087782",
+    "osmName": "Rumah Antarabangsa Universiti Malaya",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "japan_apartment",
+    "name": "Japan Apartment (Apartmen Jepun)",
+    "category": "accommodation",
+    "lat": 3.12281738125,
+    "lon": 101.64908408125,
+    "building": "Japan Apartment (Apartmen Jepun)",
+    "keywords": [
+      "aj",
+      "apartment jepun",
+      "apartmen jepun",
+      "japan apartment"
+    ],
+    "off": true,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/relation/18004466",
+    "osmName": "Apartmen Jepun",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk1",
+    "name": "Cafeteria KK1 — Buana Cafe",
+    "category": "cafeterias",
+    "lat": 3.1167989,
+    "lon": 101.6603436,
+    "building": "KK1",
+    "keywords": [
+      "kk1",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1006127528",
+    "osmName": "Buana Cafe KK1",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk2",
+    "name": "Cafeteria KK2",
+    "category": "cafeterias",
+    "lat": 3.1177663,
+    "lon": 101.657831,
+    "building": "KK2",
+    "keywords": [
+      "kk2",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/10039928475",
+    "osmName": "Kafeteria KK2",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk3",
+    "name": "Dining Hall KK3",
+    "category": "cafeterias",
+    "lat": 3.123860725,
+    "lon": 101.65083163333333,
+    "building": "KK3",
+    "keywords": [
+      "kk3",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358003445",
+    "osmName": "Dewan Makan",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk4",
+    "name": "Cafeteria KK4 — Selera Bestari",
+    "category": "cafeterias",
+    "lat": 3.1254638500000005,
+    "lon": 101.65020683333334,
+    "building": "KK4",
+    "keywords": [
+      "kk4",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358009351",
+    "osmName": "Selera Bestari K.K.4",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk5",
+    "name": "Cafeteria KK5 — Kantin Griyasari",
+    "category": "cafeterias",
+    "lat": 3.128303190909091,
+    "lon": 101.6590661909091,
+    "building": "KK5",
+    "keywords": [
+      "kk5",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/995934960",
+    "osmName": "Kantin Griyasari",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk7",
+    "name": "Cafeteria KK7",
+    "category": "cafeterias",
+    "lat": 3.125724433333333,
+    "lon": 101.6502991,
+    "building": "KK7",
+    "keywords": [
+      "kk7",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/777393566",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk9",
+    "name": "Cafeteria KK9",
+    "category": "cafeterias",
+    "lat": 3.121909685714286,
+    "lon": 101.64538561428571,
+    "building": "KK9",
+    "keywords": [
+      "kk9",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/359487857",
+    "osmName": "Kafeteria",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk10",
+    "name": "Cafeteria KK10",
+    "category": "cafeterias",
+    "lat": 3.1310625428571432,
+    "lon": 101.6496568142857,
+    "building": "KK10",
+    "keywords": [
+      "kk10",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031050993",
+    "osmName": "Kafeteria KK10",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk11",
+    "name": "Cafeteria KK11",
+    "category": "cafeterias",
+    "lat": 3.12945974,
+    "lon": 101.66105725999999,
+    "building": "KK11",
+    "keywords": [
+      "kk11",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358008601",
+    "osmName": "Kafeteria KK11",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk12",
+    "name": "Cafeteria KK12 — Foody Avenue Twelve",
+    "category": "cafeterias",
+    "lat": 3.1256305400000004,
+    "lon": 101.66114586,
+    "building": "KK12",
+    "keywords": [
+      "kk12",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/995934949",
+    "osmName": "Foody Avenue Twelve",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_engineering",
+    "name": "Engineering Faculty Canteen",
+    "category": "cafeterias",
+    "lat": 3.118214211111111,
+    "lon": 101.6563647,
+    "building": "Faculty of Engineering",
+    "keywords": [
+      "faculty of engineering",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1007727375",
+    "osmName": "Kantin Fakulti Kejuruteraan",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_science",
+    "name": "Kafe Sains",
+    "category": "cafeterias",
+    "lat": 3.1247126588235297,
+    "lon": 101.65435117058824,
+    "building": "Faculty of Science",
+    "keywords": [
+      "faculty of science",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358006589",
+    "osmName": "Kafe Sains",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_education",
+    "name": "Education Faculty Cafeteria",
+    "category": "cafeterias",
+    "lat": 3.1204887333333335,
+    "lon": 101.65239161666666,
+    "building": "Faculty of Education",
+    "keywords": [
+      "faculty of education",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/359488999",
+    "osmName": "I18 - Kafeteria Fakulti Pendidikan",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_languages",
+    "name": "Kafe Bahasa",
+    "category": "cafeterias",
+    "lat": 3.1229876400000003,
+    "lon": 101.65044672,
+    "building": "Faculty of Languages & Linguistics",
+    "keywords": [
+      "faculty of languages & linguistics",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358003447",
+    "osmName": "Kafe Bahasa",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_medicine",
+    "name": "Medicafe",
+    "category": "cafeterias",
+    "lat": 3.1145701,
+    "lon": 101.6533182,
+    "building": "Faculty of Medicine",
+    "keywords": [
+      "faculty of medicine",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9199438808",
+    "osmName": "Medicafe",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_api",
+    "name": "API Cafeteria",
+    "category": "cafeterias",
+    "lat": 3.1334563,
+    "lon": 101.6577779,
+    "building": "Academy of Islamic Studies",
+    "keywords": [
+      "academy of islamic studies",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9983909740",
+    "osmName": "Kafeteria",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_apm",
+    "name": "APM Cafeteria",
+    "category": "cafeterias",
+    "lat": 3.1247799,
+    "lon": 101.6526389,
+    "building": "Academy of Malay Studies",
+    "keywords": [
+      "academy of malay studies",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9983909743",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_ias",
+    "name": "IAS Cafeteria",
+    "category": "cafeterias",
+    "lat": 3.1245435,
+    "lon": 101.6591983,
+    "building": "Institute for Advanced Studies",
+    "keywords": [
+      "institute for advanced studies",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/9983909735",
+    "osmName": "Kafeteria",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_pasum",
+    "name": "PASUM Cafe",
+    "category": "cafeterias",
+    "lat": 3.1237764,
+    "lon": 101.6590521,
+    "building": "PASUM",
+    "keywords": [
+      "pasum",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/14046008357",
+    "osmName": "PASUM Cafe",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kps",
+    "name": "KPS Food Court — Dapur Siswa Madani",
+    "category": "cafeterias",
+    "lat": 3.1204256,
+    "lon": 101.6562623,
+    "building": "Kompleks Perdanasiswa",
+    "keywords": [
+      "kompleks perdanasiswa",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "",
+    "source": "https://www.openstreetmap.org/node/14324758235",
+    "osmName": "Dapur Siswa Madani@Universiti Malaya",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_fsktm",
+    "name": "FSKTM Cafeteria — Kafe Buana",
+    "category": "cafeterias",
+    "lat": 3.128774,
+    "lon": 101.65110248333333,
+    "building": "FSKTM",
+    "keywords": [
+      "fsktm",
+      "food",
+      "makan",
+      "kafeteria"
+    ],
+    "off": false,
+    "notes": "",
+    "group": "fsktm",
+    "source": "https://www.openstreetmap.org/way/358003293",
+    "osmName": "Kafe Buana",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_358003755",
+    "name": "Parking near KK7 (3755)",
+    "category": "parking",
+    "lat": 3.13172356,
+    "lon": 101.65112628,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358003755",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_358006590",
+    "name": "Parking near Academy of Malay Studies (APM) (6590)",
+    "category": "parking",
+    "lat": 3.1245916833333336,
+    "lon": 101.65417201666666,
+    "building": "Academy of Malay Studies (APM)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of malay studies (apm)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358006590",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_358009631",
+    "name": "Blok Letak Kereta",
+    "category": "parking",
+    "lat": 3.1169792625,
+    "lon": 101.6558270875,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/358009631",
+    "osmName": "Blok Letak Kereta",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_359486205",
+    "name": "Parking near Japan Apartment (Apartmen Jepun) (6205)",
+    "category": "parking",
+    "lat": 3.1210228625,
+    "lon": 101.6490169875,
+    "building": "Japan Apartment (Apartmen Jepun)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "japan apartment (apartmen jepun)"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/359486205",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_468195488",
+    "name": "Parking near UM Examination Hall (Dewan Peperiksaan) (5488)",
+    "category": "parking",
+    "lat": 3.1149749705882352,
+    "lon": 101.65756940588234,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "um examination hall (dewan peperiksaan)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/468195488",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_558251474",
+    "name": "Parking near Ambang Asuhan Jepun (AAJ) (1474)",
+    "category": "parking",
+    "lat": 3.1212327,
+    "lon": 101.6603088875,
+    "building": "Ambang Asuhan Jepun (AAJ)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "ambang asuhan jepun (aaj)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/558251474",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_616896852",
+    "name": "Parking near Chancellery (Bangunan Canseleri) (6852)",
+    "category": "parking",
+    "lat": 3.120081585714286,
+    "lon": 101.65837909285713,
+    "building": "Chancellery (Bangunan Canseleri)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "chancellery (bangunan canseleri)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/616896852",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_776898055",
+    "name": "Terminal Bas JPPHB Zon 2",
+    "category": "parking",
+    "lat": 3.117359291666667,
+    "lon": 101.65846677500001,
+    "building": "KK2",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk2"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/776898055",
+    "osmName": "Terminal Bas JPPHB Zon 2",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_777101318",
+    "name": "Parking near Faculty of Pharmacy (1318)",
+    "category": "parking",
+    "lat": 3.116106785714286,
+    "lon": 101.65283657857142,
+    "building": "Faculty of Pharmacy",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of pharmacy"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/777101318",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_777206175",
+    "name": "Parking near Faculty of Built Environment (6175)",
+    "category": "parking",
+    "lat": 3.1157411500000003,
+    "lon": 101.65687743,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/777206175",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_777393547",
+    "name": "Parking near Ambang Asuhan Jepun (AAJ) (3547)",
+    "category": "parking",
+    "lat": 3.1186656625,
+    "lon": 101.6626396,
+    "building": "Ambang Asuhan Jepun (AAJ)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "ambang asuhan jepun (aaj)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/777393547",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_777393559",
+    "name": "Parking near UM Examination Hall (Dewan Peperiksaan) (3559)",
+    "category": "parking",
+    "lat": 3.117994865,
+    "lon": 101.661141315,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "um examination hall (dewan peperiksaan)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/777393559",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037442",
+    "name": "Parking near UM Examination Hall (Dewan Peperiksaan) (7442)",
+    "category": "parking",
+    "lat": 3.11801454,
+    "lon": 101.66248761,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "um examination hall (dewan peperiksaan)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037442",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037447",
+    "name": "Parking near KK11 (7447)",
+    "category": "parking",
+    "lat": 3.12948664,
+    "lon": 101.66037367999999,
+    "building": "KK11",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk11"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037447",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037448",
+    "name": "Parking near Academy of Islamic Studies (API) (7448)",
+    "category": "parking",
+    "lat": 3.13212438,
+    "lon": 101.6571443,
+    "building": "Academy of Islamic Studies (API)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of islamic studies (api)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037448",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037449",
+    "name": "Parking near KK12 (7449)",
+    "category": "parking",
+    "lat": 3.1245745200000004,
+    "lon": 101.66070487,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037449",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037450",
+    "name": "Parking near Research Management & Innovation Complex (KPPI / INPUMA) (7450)",
+    "category": "parking",
+    "lat": 3.12370406,
+    "lon": 101.66096138,
+    "building": "Research Management & Innovation Complex (KPPI / INPUMA)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "research management & innovation complex (kppi / inpuma)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037450",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037451",
+    "name": "Parking near Ambang Asuhan Jepun (AAJ) (7451)",
+    "category": "parking",
+    "lat": 3.1228333,
+    "lon": 101.66097308,
+    "building": "Ambang Asuhan Jepun (AAJ)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "ambang asuhan jepun (aaj)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037451",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037452",
+    "name": "Parking near High Impact Research (HIR) Building (7452)",
+    "category": "parking",
+    "lat": 3.121262841666667,
+    "lon": 101.65491318333333,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037452",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037453",
+    "name": "Parking near Faculty of Creative Arts (7453)",
+    "category": "parking",
+    "lat": 3.121556011111111,
+    "lon": 101.65753027777777,
+    "building": "Faculty of Creative Arts",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of creative arts"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037453",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037454",
+    "name": "Parking near Faculty of Creative Arts (7454)",
+    "category": "parking",
+    "lat": 3.12112188,
+    "lon": 101.65781768,
+    "building": "Faculty of Creative Arts",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of creative arts"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037454",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037455",
+    "name": "Parking near High Impact Research (HIR) Building (7455)",
+    "category": "parking",
+    "lat": 3.12103828,
+    "lon": 101.65394805333334,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037455",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037456",
+    "name": "Parking near Academy of Malay Studies (APM) (7456)",
+    "category": "parking",
+    "lat": 3.12161833125,
+    "lon": 101.65288495625,
+    "building": "Academy of Malay Studies (APM)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of malay studies (apm)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037456",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037457",
+    "name": "Parking near High Impact Research (HIR) Building (7457)",
+    "category": "parking",
+    "lat": 3.1217113,
+    "lon": 101.65449112222223,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037457",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037458",
+    "name": "Parking near High Impact Research (HIR) Building (7458)",
+    "category": "parking",
+    "lat": 3.1230075666666663,
+    "lon": 101.65625059333334,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037458",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037459",
+    "name": "Parking near UM Examination Hall (Dewan Peperiksaan) (7459)",
+    "category": "parking",
+    "lat": 3.1163024666666668,
+    "lon": 101.65920265555556,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "um examination hall (dewan peperiksaan)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037459",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037460",
+    "name": "Parking near KK6 (7460)",
+    "category": "parking",
+    "lat": 3.11573628,
+    "lon": 101.65409767999999,
+    "building": "KK6",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk6"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037460",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037461",
+    "name": "Parking near KK6 (7461)",
+    "category": "parking",
+    "lat": 3.115100688888889,
+    "lon": 101.65570344444444,
+    "building": "KK6",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk6"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037461",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037462",
+    "name": "Parking near KK2 (7462)",
+    "category": "parking",
+    "lat": 3.1189586,
+    "lon": 101.65542487777778,
+    "building": "KK2",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk2"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037462",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037463",
+    "name": "Parking near Faculty of Built Environment (7463)",
+    "category": "parking",
+    "lat": 3.1184952,
+    "lon": 101.6539956375,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037463",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037464",
+    "name": "Parking near Faculty of Built Environment (7464)",
+    "category": "parking",
+    "lat": 3.1179111375,
+    "lon": 101.6535174,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037464",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037466",
+    "name": "Parking near KK7 (7466)",
+    "category": "parking",
+    "lat": 3.12534906,
+    "lon": 101.65045716,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924037466",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037467",
+    "name": "Parking near KK7 (7467)",
+    "category": "parking",
+    "lat": 3.1280864,
+    "lon": 101.64999898571429,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Reserved for faculty staff and visitors. Students should use the student parking area behind Block A.",
+    "group": "fsktm",
+    "source": "https://www.openstreetmap.org/way/924037467",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924037468",
+    "name": "Parking near KK7 (7468)",
+    "category": "parking",
+    "lat": 3.1278624,
+    "lon": 101.65045228,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Reserved for faculty staff and visitors. Students should use the student parking area behind Block A.",
+    "group": "fsktm",
+    "source": "https://www.openstreetmap.org/way/924037468",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051543",
+    "name": "Parking near KK12 (1543)",
+    "category": "parking",
+    "lat": 3.1259852714285716,
+    "lon": 101.66042,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051543",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051544",
+    "name": "Parking near Academy of Islamic Studies (API) (1544)",
+    "category": "parking",
+    "lat": 3.13315285,
+    "lon": 101.65741143333334,
+    "building": "Academy of Islamic Studies (API)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of islamic studies (api)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051544",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051545",
+    "name": "Parking near Ambang Asuhan Jepun (AAJ) (1545)",
+    "category": "parking",
+    "lat": 3.12314138,
+    "lon": 101.65991134,
+    "building": "Ambang Asuhan Jepun (AAJ)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "ambang asuhan jepun (aaj)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051545",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051546",
+    "name": "Parking near Asia-Europe Institute (AEI) (1546)",
+    "category": "parking",
+    "lat": 3.1253123,
+    "lon": 101.65956688,
+    "building": "Asia-Europe Institute (AEI)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "asia-europe institute (aei)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051546",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051547",
+    "name": "Parking near Asia-Europe Institute (AEI) (1547)",
+    "category": "parking",
+    "lat": 3.125791557142857,
+    "lon": 101.65923247142858,
+    "building": "Asia-Europe Institute (AEI)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "asia-europe institute (aei)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051547",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051548",
+    "name": "Parking near KK5 (1548)",
+    "category": "parking",
+    "lat": 3.1271604,
+    "lon": 101.6602585,
+    "building": "KK5",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk5"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051548",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_924051549",
+    "name": "Parking near KK12 (1549)",
+    "category": "parking",
+    "lat": 3.1267205625,
+    "lon": 101.6609957375,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/924051549",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_995934932",
+    "name": "Parking near KK12 (4932)",
+    "category": "parking",
+    "lat": 3.12622174,
+    "lon": 101.66128712,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/995934932",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_995934972",
+    "name": "Parking near KK5 (4972)",
+    "category": "parking",
+    "lat": 3.1268498,
+    "lon": 101.65953222857142,
+    "building": "KK5",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk5"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/995934972",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_996017085",
+    "name": "Parking near KK12 (7085)",
+    "category": "parking",
+    "lat": 3.1250768399999997,
+    "lon": 101.66119122,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996017085",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_996254549",
+    "name": "Parking near Faculty of Dentistry (4549)",
+    "category": "parking",
+    "lat": 3.1110520142857143,
+    "lon": 101.65322352857142,
+    "building": "Faculty of Dentistry",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of dentistry"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996254549",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_996254550",
+    "name": "Parkir B, Fakulti Alam Bina",
+    "category": "parking",
+    "lat": 3.11649425,
+    "lon": 101.6546288625,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/996254550",
+    "osmName": "Parkir B, Fakulti Alam Bina",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1007615127",
+    "name": "Parking near UM Examination Hall (Dewan Peperiksaan) (5127)",
+    "category": "parking",
+    "lat": 3.1155393444444446,
+    "lon": 101.65935732222222,
+    "building": "UM Examination Hall (Dewan Peperiksaan)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "um examination hall (dewan peperiksaan)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1007615127",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031066584",
+    "name": "Parking near KK7 (6584)",
+    "category": "parking",
+    "lat": 3.130070109090909,
+    "lon": 101.64984595454547,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031066584",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031066585",
+    "name": "Parking near KK7 (6585)",
+    "category": "parking",
+    "lat": 3.1299981285714287,
+    "lon": 101.65020347142857,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031066585",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031066586",
+    "name": "Parking near KK7 (6586)",
+    "category": "parking",
+    "lat": 3.1297493142857142,
+    "lon": 101.65059058571428,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031066586",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031066587",
+    "name": "Parking near KK7 (6587)",
+    "category": "parking",
+    "lat": 3.129881357142857,
+    "lon": 101.64895827142857,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031066587",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031904764",
+    "name": "Parking near KK3 (4764)",
+    "category": "parking",
+    "lat": 3.124275666666667,
+    "lon": 101.65041518333334,
+    "building": "KK3",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk3"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031904764",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1031930269",
+    "name": "Parking near KK11 (0269)",
+    "category": "parking",
+    "lat": 3.12910126,
+    "lon": 101.66089716,
+    "building": "KK11",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk11"
+    ],
+    "off": false,
+    "notes": "For designated users only; check signs.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1031930269",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1033432683",
+    "name": "Parking near KK5 (2683)",
+    "category": "parking",
+    "lat": 3.12695808,
+    "lon": 101.65803682,
+    "building": "KK5",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk5"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1033432683",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1089920642",
+    "name": "Parking near KK2 (0642)",
+    "category": "parking",
+    "lat": 3.1172193625,
+    "lon": 101.6588658,
+    "building": "KK2",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk2"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1089920642",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1098302323",
+    "name": "Parking near KK7 (2323)",
+    "category": "parking",
+    "lat": 3.1306792000000003,
+    "lon": 101.65064385999999,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1098302323",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1098302324",
+    "name": "Parking near KK7 (2324)",
+    "category": "parking",
+    "lat": 3.13084955,
+    "lon": 101.64991438333334,
+    "building": "KK7",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk7"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1098302324",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1125081408",
+    "name": "Parkir Staf Perpustakaan Universiti Malaya",
+    "category": "parking",
+    "lat": 3.120717123529412,
+    "lon": 101.65418275882354,
+    "building": "Faculty of Creative Arts",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of creative arts"
+    ],
+    "off": false,
+    "notes": "Library staff parking. Permit required; not general student parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1125081408",
+    "osmName": "Parkir Staf Perpustakaan Universiti Malaya",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1162441095",
+    "name": "Parking near KK4 (1095)",
+    "category": "parking",
+    "lat": 3.1257439285714286,
+    "lon": 101.64937487142856,
+    "building": "KK4",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk4"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1162441095",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1174634879",
+    "name": "Parking near Academy of Malay Studies (APM) (4879)",
+    "category": "parking",
+    "lat": 3.123878788888889,
+    "lon": 101.65429378888888,
+    "building": "Academy of Malay Studies (APM)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of malay studies (apm)"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1174634879",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1193505354",
+    "name": "Parking near Academy of Malay Studies (APM) (5354)",
+    "category": "parking",
+    "lat": 3.12541372,
+    "lon": 101.65375233,
+    "building": "Academy of Malay Studies (APM)",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "academy of malay studies (apm)"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1193505354",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1230384124",
+    "name": "Parking near KK11 (4124)",
+    "category": "parking",
+    "lat": 3.12907412,
+    "lon": 101.66104392,
+    "building": "KK11",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk11"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1230384124",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1237936879",
+    "name": "Parking near Faculty of Built Environment (6879)",
+    "category": "parking",
+    "lat": 3.1169770199999998,
+    "lon": 101.65472088,
+    "building": "Faculty of Built Environment",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "faculty of built environment"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1237936879",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1291303558",
+    "name": "Parking near KK12 (3558)",
+    "category": "parking",
+    "lat": 3.125903485714286,
+    "lon": 101.66117007142857,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1291303558",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1291303559",
+    "name": "Parking near KK12 (3559)",
+    "category": "parking",
+    "lat": 3.1254549799999998,
+    "lon": 101.66068351999999,
+    "building": "KK12",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "kk12"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1291303559",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1295000717",
+    "name": "Parking near High Impact Research (HIR) Building (0717)",
+    "category": "parking",
+    "lat": 3.1214931285714287,
+    "lon": 101.65534565714286,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1295000717",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1327139860",
+    "name": "Parking near High Impact Research (HIR) Building (9860)",
+    "category": "parking",
+    "lat": 3.1221307727272727,
+    "lon": 101.65524103636363,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Restricted parking. Student/staff/visitor eligibility is unconfirmed; check signs or the campus office.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1327139860",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1572359076",
+    "name": "Parking near High Impact Research (HIR) Building (9076)",
+    "category": "parking",
+    "lat": 3.12229074,
+    "lon": 101.65587296000001,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1572359076",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "parking_osm_1572359080",
+    "name": "Parking near High Impact Research (HIR) Building (9080)",
+    "category": "parking",
+    "lat": 3.12246638,
+    "lon": 101.6549782,
+    "building": "High Impact Research (HIR) Building",
+    "keywords": [
+      "parking",
+      "car park",
+      "tempat letak kereta",
+      "high impact research (hir) building"
+    ],
+    "off": false,
+    "notes": "Student/staff/visitor restrictions unconfirmed; check posted signs before parking.",
+    "group": "",
+    "source": "https://www.openstreetmap.org/way/1572359080",
+    "osmName": "",
+    "position": "Mapped place centre; entrance not field-verified."
+  },
+  {
+    "id": "cafeteria_kk13",
+    "name": "Nurich Cafe & Catering (KK13)",
+    "category": "cafeterias",
+    "lat": 3.120655606975418,
+    "lon": 101.6400512999002,
+    "building": "KK13",
+    "off": true,
+    "source": "User-provided coordinates, 2026-10-29",
+    "officialSource": "https://sustainability.um.edu.my/healthy-and-sustainable-food-um",
+    "position": "User-confirmed cafe location; not independently surveyed."
+  },
+  {
+    "id": "cafeteria_kk6",
+    "name": "Nurich Cafe & Catering (KK6)",
+    "category": "cafeterias",
+    "lat": 3.1144417040497347,
+    "lon": 101.65413117979902,
+    "building": "KK6",
+    "off": false,
+    "source": "User-provided coordinates, 2026-10-29",
+    "position": "User-confirmed cafe location; not independently surveyed."
+  }
+]

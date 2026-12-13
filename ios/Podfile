@@ -1,0 +1,42 @@
+platform :ios, '14.0'
+
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  settings = File.join(__dir__, 'Flutter', 'Generated.xcconfig')
+  File.foreach(settings) do |line|
+    return line.split('=', 2).last.strip if line.start_with?('FLUTTER_ROOT=')
+  end
+  raise "FLUTTER_ROOT is missing from #{settings}. Run flutter pub get first."
+end
+
+require File.join(flutter_root, 'packages', 'flutter_tools', 'bin', 'podhelper')
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  use_frameworks! :linkage => :static
+  flutter_install_all_ios_pods(__dir__)
+
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+    next unless target.name == 'geolocator_apple'
+
+    target.build_configurations.each do |config|
+      definitions = config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= ['$(inherited)']
+      definitions << 'BYPASS_PERMISSION_LOCATION_ALWAYS=1'
+    end
+  end
+end
