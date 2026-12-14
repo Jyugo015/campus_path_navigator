@@ -18,7 +18,9 @@ class ExploreScreen extends StatefulWidget {
   State<ExploreScreen> createState() => _ExploreScreenState();
 }
 
-class _ExploreScreenState extends State<ExploreScreen> {
+class _ExploreScreenState extends State<ExploreScreen> with WidgetsBindingObserver {
+  bool _locating = false;
+  int _requestId = 0;
   UserPosition? _userPos;
   List<CampusLocation> _firestorePois = [];
 
@@ -31,6 +33,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _loadUserPosition();
     // Subscribe to Firestore POIs added via the Add Location screen.
     PoiService.stream.listen((pois) {
@@ -43,20 +46,40 @@ class _ExploreScreenState extends State<ExploreScreen> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _routeDebounce?.cancel();
     super.dispose();
   }
 
-  Future<void> _loadUserPosition() async {
-    // Instant start with the last cached position so cards resolve fast.
-    final last = await LocationService.getLastKnown();
-    if (last != null && mounted) {
-      setState(() => _userPos = last);
-      _fetchRoutes(immediate: true);
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed && !_locating) {
+      _loadUserPosition();
     }
-    // Then refine with a fresh, precise fix.
-    final pos = await LocationService.getPosition();
-    if (mounted) setState(() => _userPos = pos ?? last);
+  }
+
+  Future<void> _loadUserPosition() async {
+    if (_locating) return;
+    setState(() => _locating = true);
+    final last = await LocationService.getLastKnown()
+        .timeout(const Duration(seconds: 2), onTimeout: () => null);
+    if (!mounted) return;
+    if (last != null && _userPos == null) _usePosition(last);
+    var pos = await LocationService.getPosition();
+    if (mounted && pos == null && _userPos == null) {
+      await Future<void>.delayed(const Duration(seconds: 1));
+      if (mounted) pos = await LocationService.getPosition();
+    }
+    if (!mounted) return;
+    if (pos != null && pos != _userPos) _usePosition(pos);
+    setState(() => _locating = false);
+  }
+
+  void _usePosition(UserPosition position) {
+    setState(() {
+      _userPos = position;
+      _routeCache.clear();
+    });
     _fetchRoutes(immediate: true);
   }
 
@@ -76,8 +99,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
     final pos = _userPos;
     final nearby = _nearbyLocations;
     if (pos == null || nearby.isEmpty) return;
+    final id = ++_requestId;
     final routes = await RouteService.walkingMatrix(pos, nearby);
-    if (!mounted) return;
+    if (!mounted || id != _requestId || pos != _userPos) return;
     // Fill every nearby card so each resolves exactly once: real Mapbox
     // value if available, else a straight-line fallback.
     final filled = <String, ({int meters, int minutes})>{};
@@ -109,17 +133,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
     return sorted.take(4).toList();
   }
 
-  // Builds the nearby cards and self-heals: if any visible card is still
-  // missing its route, schedule an immediate fetch after this frame. This runs
-  // on every build (including after hot reload), so cards never stay stuck.
   List<Widget> _buildNearbyCards() {
     final nearby = _nearbyLocations;
-    if (_userPos != null &&
-        nearby.any((l) => !_routeCache.containsKey(l.id))) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) _fetchRoutes(immediate: true);
-      });
-    }
     return nearby
         .map((loc) => _NearbyCard(
               location: loc,
@@ -331,6 +346,18 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           ),
                         ),
                         const SizedBox(height: 12),
+                        if (_userPos == null)
+                          if (_locating)
+                            const Text('Finding your location…')
+                          else
+                            Row(children: [
+                              const Expanded(child: Text('Location unavailable')),
+                              TextButton.icon(
+                                onPressed: _loadUserPosition,
+                                icon: const Icon(Icons.refresh),
+                                label: const Text('Retry'),
+                              ),
+                            ]),
                         ..._buildNearbyCards(),
                         const SizedBox(height: 12),
                       ],

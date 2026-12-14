@@ -4,9 +4,23 @@ import 'package:geolocator/geolocator.dart' as geo;
 typedef UserPosition = ({double lat, double lon});
 
 class LocationService {
+  static Future<UserPosition?>? _pending;
+
   /// Requests permission and returns the user's current GPS position.
   /// Returns null if permission is denied or location is unavailable.
-  static Future<UserPosition?> getPosition() async {
+  static Future<UserPosition?> getPosition() =>
+      _pending ??= _readPosition().whenComplete(() => _pending = null);
+
+  // Explore and Saved mount together. Share the native permission request.
+  static Future<UserPosition?> _readPosition() async {
+    try {
+      return await _getAuthorizedPosition();
+    } catch (error) {
+      return null;
+    }
+  }
+
+  static Future<UserPosition?> _getAuthorizedPosition() async {
     if (!await geo.Geolocator.isLocationServiceEnabled()) { return null; }
 
     var perm = await geo.Geolocator.checkPermission();
@@ -18,15 +32,13 @@ class LocationService {
       return null;
     }
 
-    try {
-      final pos = await geo.Geolocator.getCurrentPosition(
-        locationSettings:
-            const geo.LocationSettings(accuracy: geo.LocationAccuracy.high),
-      );
-      return (lat: pos.latitude, lon: pos.longitude);
-    } catch (_) {
-      return null;
-    }
+    final pos = await geo.Geolocator.getCurrentPosition(
+      locationSettings: const geo.LocationSettings(
+        accuracy: geo.LocationAccuracy.high,
+        timeLimit: Duration(seconds: 12),
+      ),
+    );
+    return (lat: pos.latitude, lon: pos.longitude);
   }
 
   /// Returns the last cached GPS position instantly (no fresh fix).
