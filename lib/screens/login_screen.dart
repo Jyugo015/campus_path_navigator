@@ -4,6 +4,7 @@ import 'package:flutter_animate/flutter_animate.dart';
 
 import '../app_theme.dart';
 import '../services/auth_service.dart';
+import 'password_reset_dialog.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -38,6 +39,23 @@ class _LoginScreenState extends State<LoginScreen> {
     final id = _idController.text.trim();
     if (id.isEmpty) return '';
     return AuthService.toEmail(id, _selectedRole);
+  }
+
+  Future<void> _forgotPassword() async {
+    final account = await showDialog<(String, String)>(
+      context: context,
+      builder: (_) => PasswordResetDialog(
+        initialId: _idController.text.trim(),
+        initialRole: _selectedRole,
+      ),
+    );
+    if (!mounted || account == null) return;
+    setState(() {
+      _idController.text = account.$1;
+      _selectedRole = account.$2;
+      _passwordController.clear();
+      _errorMessage = null;
+    });
   }
 
   Future<void> _submit() async {
@@ -281,8 +299,10 @@ class _LoginScreenState extends State<LoginScreen> {
                       children: [
                         _label('Password'),
                         if (!_isSignUp)
-                          GestureDetector(
-                            onTap: () {},
+                          TextButton(
+                            onPressed: _isLoading || _isGuestLoading
+                                ? null
+                                : _forgotPassword,
                             child: const Text(
                               'Forgot Password?',
                               style: TextStyle(

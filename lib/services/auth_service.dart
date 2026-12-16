@@ -52,6 +52,9 @@ class AuthService {
     return role == 'Staff' ? '$id@um.edu.my' : '$id@siswa.um.edu.my';
   }
 
+  static Future<void> sendPasswordResetEmail(String email) =>
+      _auth.sendPasswordResetEmail(email: email);
+
   // Sign in only — does NOT auto-create accounts.
   static Future<void> signIn(String umId, String password, String role) async {
     _guestMode = false;
